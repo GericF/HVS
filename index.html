@@ -1,0 +1,348 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--tamnoplava:#0c2b59;--svijetloplava:#e5f0ff;--bijela:#ffffff;--crna:#000000;--text--primary:#000000;--kartica-pozadina:#e5f0ff4d;--kartica-istaknuta:#5283cc1a;--hover-svijetla:#cce2ff;--link-hover:#296ecc;--navlink:#222222;--glow-btn-secondary:inset 0 0 15px 2px rgba(255, 255, 255, 0.2);--size--8px:8px;--size--10px:10px;--size--14px:14px;--size--16px:16px;--size--20px:20px;--size--24px:24px;--size--28px:28px;--size--32px:32px;--size--36px:36px;--size--40px:40px;--size--48px:48px;--size--56px:56px;--size--64px:64px;--size--72px:72px;--size--80px:80px;--size--96px:96px;--size--112px:112px;--size--120px:120px;--container-max:1350px;--hero-top:160px;--radius-pill:200px;--radius-card:12px;--radius-vijest:13px;--radius-search:10px;--radius-submit:6px;--font-sans:Lato, sans-serif;--text-heading-1:700 56px/1.3 var(--font-sans);--text-heading-1-caps:700 36px/1.3 var(--font-sans);--text-heading-2:700 48px/1.2 var(--font-sans);--text-heading-3:700 40px/1.2 var(--font-sans);--text-heading-4:700 32px/1.2 var(--font-sans);--text-heading-5:400 24px/1.2 var(--font-sans);--text-heading-6:400 20px/1.2 var(--font-sans);--text-body:400 16px/1.2 var(--font-sans);--text-paragraph:400 16px/1.3 var(--font-sans);--text-paragraph-small:400 14px/1.2 var(--font-sans);}}</style>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<title>Naslovnica — desktop</title>
+<script src="./vendor/open-from-disk.js" data-key="64afc49b-6f8e-4077-9d64-9e41b5b48da3" data-page="Home.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/hvs/tokens.css">
+<link rel="stylesheet" href="ds/hvs/bundle.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+
+body { margin: 0; color: var(--text--primary); font-family: var(--font-sans); background-color: #ffffff; }
+a { color: var(--crna); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 4px; }
+.container { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--size--20px); box-sizing: border-box; }
+.section { padding: var(--size--112px) 0; }
+.section.pt-0 { padding-top: 0; }
+.footer { border-top: 1px solid var(--tamnoplava); padding: var(--size--80px) 0 var(--size--32px); }
+.lista { list-style: none; margin: 0; padding: 0; }
+.tekst-link { color: var(--tamnoplava); text-decoration: underline; text-underline-offset: 4px; transition: all 300ms ease; }
+.tekst-link:hover { color: var(--link-hover); }
+.heading-1, .heading-2, .heading-3, .heading-4, .heading-5, .heading-6, .paragraph, .paragraph-small { margin: 0; }
+.menubtn { display: none; }
+.label { text-transform: uppercase; letter-spacing: 0.08em; color: var(--tamnoplava); }
+/* hero */
+.hm-hero { position: relative; background: var(--tamnoplava); overflow: hidden; }
+.hm-hero-photo { position: absolute; top: 0; right: 0; width: 54%; height: 100%; object-fit: cover; object-position: 58% 50%; }
+.hm-hero-row { position: relative; display: flex; align-items: center; min-height: 660px; }
+.hm-hero-copy { width: 42%; display: flex; flex-direction: column; align-items: flex-start; gap: var(--size--24px); padding: var(--size--80px) 0; color: var(--bijela); }
+.hm-actions { display: flex; flex-wrap: wrap; gap: var(--size--16px); margin-top: var(--size--16px); }
+/* section head */
+.hm-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--size--16px) var(--size--24px); margin-bottom: var(--size--36px); }
+/* events */
+.hm-events { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--size--24px); }
+.hm-event { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--svijetloplava); border-radius: var(--radius-card); background: var(--kartica-pozadina); }
+.hm-event-media { position: relative; aspect-ratio: 16 / 9; background: var(--tamnoplava); }
+.hm-event-media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hm-event-shade { position: absolute; inset: 0; background: rgba(12, 43, 89, 0.7); }
+.hm-event-media > img.hm-event-logo { inset: 50% auto auto 50%; transform: translate(-50%, -50%); width: 56%; height: auto; object-fit: contain; }
+.hm-event-body { display: flex; flex-direction: column; align-items: flex-start; gap: var(--size--10px); flex: 1 1 auto; padding: var(--size--28px) var(--size--24px); }
+.hm-event-body > .btn_round { margin-top: auto; }
+.hm-event-body > .paragraph { margin-bottom: var(--size--16px); }
+/* news */
+.hm-lead { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--size--48px); align-items: center; }
+.hm-lead-copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--size--16px); }
+.hm-news { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--size--24px); margin-top: var(--size--48px); }
+.hm-news > .vijestiitem { width: auto; display: flex; flex-direction: column; }
+.hm-news .body { flex: 1 1 auto; align-items: flex-start; padding: var(--size--20px) var(--size--16px) var(--size--24px); }
+.hm-news .tekst-link { margin-top: auto; }
+.slot { display: grid; place-items: center; text-align: center; background: var(--svijetloplava); color: var(--tamnoplava); font-size: 14px; }
+/* races + notices */
+.hm-tint { background: var(--kartica-pozadina); }
+.hm-split { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: var(--size--64px); align-items: start; }
+.hm-stack { display: flex; flex-direction: column; gap: var(--size--10px); }
+.hm-race { display: grid; grid-template-columns: 132px minmax(0, 1fr) auto; align-items: center; gap: var(--size--16px); min-height: 0; padding: var(--size--16px); background: var(--bijela); }
+.hm-race .heading-6 { line-height: 1.2; }
+.hm-race-date { font-weight: 700; color: var(--tamnoplava); }
+.hm-note { display: flex; flex-direction: column; gap: 6px; padding: var(--size--16px) 0; border-top: 1px solid var(--hover-svijetla); }
+.hm-note:last-of-type { border-bottom: 1px solid var(--hover-svijetla); }
+.hm-more { margin-top: var(--size--24px); }
+/* quick links */
+.hm-quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--size--16px); margin-top: var(--size--36px); }
+.hm-quick > a { display: flex; align-items: center; justify-content: space-between; gap: var(--size--16px); min-height: 44px; padding: var(--size--24px); border: 1px solid var(--svijetloplava); border-radius: var(--radius-card); color: var(--bijela); transition: all 300ms ease; }
+.hm-quick > a:hover { background: var(--hover-svijetla); color: var(--tamnoplava); }
+.hm-quick > a:focus-visible { outline: 2px solid var(--svijetloplava); outline-offset: 3px; }
+.hm-quick svg { flex: 0 0 auto; }
+/* ---- Webflow breakpoints: Tablet <=991, Mobile L <=767, Mobile <=478 ---- */
+@media (max-width: 991px) {
+  :root { --size--120px: 112px; --size--112px: 104px; --size--96px: 88px; --size--80px: 72px; --size--72px: 64px; --size--64px: 56px; --size--56px: 48px; --size--48px: 40px; --size--40px: 32px; --size--36px: 30px; --size--32px: 28px; --size--28px: 24px; --size--24px: 20px; --size--20px: 18px; --size--16px: 14px; --size--14px: 14px; --size--10px: 8px; --hero-top: 136px; --h1: 48px; --h2: 40px; --h3: 32px; --h4: 28px; --h5: 20px; --h6: 18px; --p: 14px; --ps: 14px; }
+  .heading-1 { font-size: var(--h1); } .heading-2 { font-size: var(--h2); } .heading-3 { font-size: var(--h3); } .heading-4 { font-size: var(--h4); }
+  .heading-5 { font-size: var(--h5); } .heading-6 { font-size: var(--h6); font-weight: 600; } .paragraph { font-size: var(--p); } .paragraph-small { font-size: var(--ps); }
+  .container { padding-left: 20px; padding-right: 20px; }
+  .nav-menu { display: none !important; }
+  .navbtn.navbtn { margin-left: auto; font-size: var(--p); }
+  .menubtn { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: var(--tamnoplava); cursor: pointer; }
+  .btn-primary, .btn-secondary, .btn_round { font-size: var(--p); }
+  .hm-hero-row { min-height: 520px; }
+  .hm-hero-photo { width: 50%; }
+  .hm-hero-copy { width: 46%; }
+  .hm-split { grid-template-columns: minmax(0, 1fr); }
+  .hm-quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  :root { --size--120px: 104px; --size--112px: 96px; --size--96px: 80px; --size--80px: 64px; --size--72px: 56px; --size--64px: 48px; --size--56px: 40px; --size--48px: 32px; --size--40px: 28px; --size--36px: 24px; --size--32px: 22px; --size--28px: 20px; --size--24px: 18px; --size--20px: 16px; --hero-top: 128px; --h1: 40px; --h2: 32px; --h3: 28px; --h4: 22px; --h5: 18px; --h6: 16px; }
+  .hm-hero-photo { position: static; display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; }
+  .hm-hero-row { min-height: 0; }
+  .hm-hero-copy { width: 100%; padding: var(--size--48px) 0 var(--size--64px); }
+  .hm-events, .hm-lead, .hm-news { grid-template-columns: minmax(0, 1fr); }
+  .hm-lead { gap: var(--size--24px); }
+  .hm-news { margin-top: var(--size--36px); }
+}
+@media (max-width: 478px) {
+  :root { --size--120px: 96px; --size--112px: 88px; --size--96px: 72px; --size--80px: 56px; --size--72px: 48px; --size--64px: 40px; --size--56px: 32px; --size--48px: 28px; --size--40px: 24px; --size--36px: 22px; --size--32px: 20px; --size--28px: 18px; --size--24px: 16px; --size--20px: 14px; --hero-top: 112px; --h1: 32px; --h2: 28px; --h3: 24px; --h4: 20px; --h5: 16px; --h6: 14px; --ps: 12px; }
+  .hm-actions { align-self: stretch; flex-direction: column; }
+  .hm-quick { grid-template-columns: minmax(0, 1fr); }
+  .hm-quick > a { padding: var(--size--20px); }
+  .hm-race { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; }
+  .hm-race-date { grid-column: 1 / -1; }
+  .stretch-btn { width: 100%; box-sizing: border-box; }
+}
+</style>
+</helmet>
+<div style="width: 100%; min-width: 0" lang="hr">
+<nav class="navbar" style="position: sticky; top: 0; z-index: 10; display: block; padding: 0">
+  <div class="container" style="display: flex; align-items: center; justify-content: space-between; gap: var(--size--16px); padding-top: var(--size--10px); padding-bottom: var(--size--10px)">
+  <a href="https://www.veslanje.hr/" aria-label="Hrvatski veslački savez, naslovnica" style="flex: 0 0 auto; display: block"><img src="./assets/4eb31334e649958143ff0673404837a1.png" alt="Hrvatski veslački savez" style="height: 48px; width: auto; display: block"></a>
+  <div class="nav-menu" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--size--8px); flex: 1 1 auto; min-width: 0">
+    <a class="navlink w--current" href="https://www.veslanje.hr/" style="padding: var(--size--20px) var(--size--10px)">Naslovnica</a>
+    <a class="navlink" href="https://www.veslanje.hr/vijesti" style="padding: var(--size--20px) var(--size--10px)">Vijesti</a>
+    <a class="navlink" href="https://www.veslanje.hr/obavijesti-hvs-a" style="padding: var(--size--20px) var(--size--10px)">Obavijesti tajništva</a>
+    <a class="navlink" href="https://www.veslanje.hr/izborna-vrsta" style="padding: var(--size--20px) var(--size--10px)">Izborna vrsta</a>
+    <a class="navlink" href="https://www.veslanje.hr/clanovi-hvsa" style="padding: var(--size--20px) var(--size--10px)">Klubovi</a>
+    <a class="navlink" href="https://www.veslanje.hr/coach-conference-zagreb-2027" style="padding: var(--size--20px) var(--size--10px)">Coach Conference</a>
+    <a class="navlink" href="https://hvs-rezultati.furkisport.com" style="padding: var(--size--20px) var(--size--10px)">Rezultati</a>
+    <a class="navlink" href="https://www.veslanje.hr/kontaktirajte-nas" style="padding: var(--size--20px) var(--size--10px)">Kontakt</a>
+    <a class="navlink" href="#top" style="padding: var(--size--20px) var(--size--10px)">Ostalo ▾</a>
+  </div>
+  <a class="navbtn" href="https://www.veslanje.hr/registracija-veslaca" style="flex: 0 0 auto">Registracija</a>
+  <button class="menubtn" type="button" aria-label="Izbornik"><svg width="24" height="18" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M1 1h22M1 9h22M1 17h22"></path></svg></button>
+  </div>
+</nav>
+<main>
+
+<!-- 1 · HERO -->
+<section class="hm-hero" id="top">
+  <img class="hm-hero-photo" src="./assets/e57630dd10db08328350de72ad5567b8.jpg" alt="Braća Sinković i braća Lončarić u četvercu na regati">
+  <div class="container hm-hero-row">
+    <div class="hm-hero-copy">
+      <h1 class="heading-1" style="text-wrap: balance">Hrvatski veslački savez</h1>
+      <p class="heading-5" style="color: var(--svijetloplava); text-wrap: pretty">Krovna organizacija veslačkog sporta u Hrvatskoj, osnovana 1939. u Zagrebu.</p>
+      <div class="hm-actions">
+        <a class="btn-primary" href="https://www.veslanje.hr/coach-conference-zagreb-2027">Coach Conference Zagreb 2027</a>
+        <a class="btn-secondary" href="https://hookasp.czd.hr/kasp/zahtjevi/1">Zahtjev za kategorizaciju</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · ZAGREB DOMACIN -->
+<section class="section" id="dogadaji">
+  <div class="container">
+    <div class="hm-head"><h2 class="heading-2">Zagreb je domaćin u 2027.</h2></div>
+    <div class="hm-events">
+      <article class="hm-event">
+        <div class="hm-event-media"><img src="./assets/1521a6750aaffdee0f98a12e08130ec9.jpg" alt=""><div class="hm-event-shade"></div><img class="hm-event-logo" src="./assets/eecd5e69c97570ba67fc42bfabc9fc34.png" alt="2027 World Rowing Coaches Conference, Zagreb, Croatia"></div>
+        <div class="hm-event-body">
+          <p class="paragraph-small label">25.–28. veljače 2027. · The Westin Zagreb</p>
+          <h3 class="heading-4">World Rowing Coaches Conference</h3>
+          <p class="paragraph">Treneri, znanstvenici i stručnjaci iz cijelog svijeta prvi put uživo od 2019. godine.</p>
+          <a class="btn_round stretch-btn" href="https://www.veslanje.hr/coach-conference-zagreb-2027">Stranica konferencije</a>
+        </div>
+      </article>
+      <article class="hm-event">
+        <div class="hm-event-media"><img src="./assets/8ec01bbe468fd128ee310c1d0f82553e.jpg" alt="Ciljni toranj i tribine na regatnoj stazi Jarun"></div>
+        <div class="hm-event-body">
+          <p class="paragraph-small label">15.–16. svibnja 2027. · Jarun, Zagreb</p>
+          <h3 class="heading-4">Europsko prvenstvo u veslanju za juniore</h3>
+          <p class="paragraph">Očekuje se oko 800 sudionika iz oko 35 europskih zemalja.</p>
+          <a class="btn_round stretch-btn" href="https://www.veslanje.hr/vijesti/europsko-prvenstvo-u-veslanju-za-juniore-2027">Više o prvenstvu</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · NOVOSTI -->
+<section class="section pt-0" id="novosti">
+  <div class="container">
+    <div class="hm-head"><h2 class="heading-2">Novosti i vijesti iz svijeta veslanja</h2><a class="tekst-link paragraph" href="https://www.veslanje.hr/vijesti">Sve vijesti</a></div>
+    <article class="hm-lead">
+      <div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 16 / 10; border-radius: var(--radius-vijest)">Fotografija: glavna vijest</div>
+      <div class="hm-lead-copy">
+        <p class="paragraph-small" style="color: var(--tamnoplava)">28. 12. 2026.</p>
+        <h3 class="heading-4">PROMJENE U KALENDARU NATJECANJA ZA 2027. GODINU</h3>
+        <p class="heading-6" style="font-weight: 400">Ove godine samo dvije utrke Svjetskog kupa, Szeged i Račice</p>
+        <a class="btn_round stretch-btn" href="https://www.veslanje.hr/vijesti/promjene-u-kalendaru-natjecanja-za-2027-godinu">Pročitaj više</a>
+      </div>
+    </article>
+    <div class="hm-news">
+      <article class="vijestiitem">
+        <div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 3 / 2">Fotografija: SilverSkiff</div>
+        <div class="body">
+          <p class="paragraph-small" style="color: var(--tamnoplava)">7. 11. 2026.</p>
+          <h3 class="heading-6" style="font-weight: 700">SILVERSKIFF 2026. GODINE</h3>
+          <p class="paragraph">33 hrvatska veslača i veslačice uzrasta od juniora do veterana nastupa na najvećoj svjetskoj utrci izdržljivosti za samce</p>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/vijesti/silverskiff-2026-godine" aria-label="Pročitaj više: SILVERSKIFF 2026. GODINE">Pročitaj više</a>
+        </div>
+      </article>
+      <article class="vijestiitem">
+        <div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 3 / 2">Fotografija: Ivan Talaja</div>
+        <div class="body">
+          <p class="paragraph-small" style="color: var(--tamnoplava)">29. 10. 2026.</p>
+          <h3 class="heading-6" style="font-weight: 700">IVAN TALAJA: "VJERUJEM U EKIPU, VJERUJEM U SEBE, VJERUJEM U USPJEH!"</h3>
+          <p class="paragraph">Ivan Talaja je svoj potencijal počeo pretvarati u postignuća. Sustavan rad polako ga pretvara u predvodnika nove generacije</p>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/vijesti/ivan-talaja-vjerujem-u-ekipu-vjerujem-u-sebe-vjarujem-u-uspjeh" aria-label="Pročitaj više: IVAN TALAJA: VJERUJEM U EKIPU, VJERUJEM U SEBE, VJERUJEM U USPJEH!">Pročitaj više</a>
+        </div>
+      </article>
+      <article class="vijestiitem">
+        <div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 3 / 2">Fotografija: beach sprint</div>
+        <div class="body">
+          <p class="paragraph-small" style="color: var(--tamnoplava)">15. 10. 2026.</p>
+          <h3 class="heading-6" style="font-weight: 700">ZAŠTO BEACH SPRINT!?</h3>
+          <p class="paragraph">Beach sprint smanjuje razdaljinu između natjecatelja i gledatelja</p>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/vijesti/zasto-beach-sprint" aria-label="Pročitaj više: ZAŠTO BEACH SPRINT!?">Pročitaj više</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · REGATE I OBAVIJESTI -->
+<section class="section hm-tint" id="regate">
+  <div class="container hm-split">
+    <div>
+      <div class="hm-head"><h2 class="heading-3">Istaknute regate 2027.</h2></div>
+      <div class="hm-stack">
+        <article class="regatta-card hm-race">
+          <p class="paragraph hm-race-date">13. veljače</p>
+          <div class="hm-race-name"><h3 class="heading-6">Otvoreno prvenstvo Hrvatske na veslačkim simulatorima</h3><p class="paragraph-small" style="margin-top: 4px">Rijeka</p></div>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/kalendar-natjecanja-hvs-a" aria-label="Vidi više: Otvoreno prvenstvo Hrvatske na veslačkim simulatorima">Vidi više</a>
+        </article>
+        <article class="regatta-card hm-race">
+          <p class="paragraph hm-race-date">9.–11. travnja</p>
+          <div class="hm-race-name"><h3 class="heading-6">Croatia Open 2027</h3><p class="paragraph-small" style="margin-top: 4px">Zagreb</p></div>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/kalendar-natjecanja-hvs-a" aria-label="Vidi više: Croatia Open 2027">Vidi više</a>
+        </article>
+        <article class="regatta-card hm-race">
+          <p class="paragraph hm-race-date">24.–25. travnja</p>
+          <div class="hm-race-name"><h3 class="heading-6">Hrvatsko veslačko prvenstvo za seniore i veterane</h3><p class="paragraph-small" style="margin-top: 4px">Zagreb</p></div>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/kalendar-natjecanja-hvs-a" aria-label="Vidi više: Hrvatsko veslačko prvenstvo za seniore i veterane">Vidi više</a>
+        </article>
+        <article class="regatta-card hm-race">
+          <p class="paragraph hm-race-date">15.–16. svibnja</p>
+          <div class="hm-race-name"><h3 class="heading-6">Europsko veslačko U19 prvenstvo</h3><p class="paragraph-small" style="margin-top: 4px">Zagreb</p></div>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/kalendar-natjecanja-hvs-a" aria-label="Vidi više: Europsko veslačko U19 prvenstvo">Vidi više</a>
+        </article>
+        <article class="regatta-card hm-race">
+          <p class="paragraph hm-race-date">2.–4. srpnja</p>
+          <div class="hm-race-name"><h3 class="heading-6">Hrvatsko veslačko prvenstvo za juniore i kadete</h3><p class="paragraph-small" style="margin-top: 4px">Zagreb</p></div>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/kalendar-natjecanja-hvs-a" aria-label="Vidi više: Hrvatsko veslačko prvenstvo za juniore i kadete">Vidi više</a>
+        </article>
+        <article class="regatta-card hm-race">
+          <p class="paragraph hm-race-date">16. listopada</p>
+          <div class="hm-race-name"><h3 class="heading-6">Hrvatsko veslačko beach sprint prvenstvo</h3><p class="paragraph-small" style="margin-top: 4px">Nin</p></div>
+          <a class="tekst-link paragraph" href="https://www.veslanje.hr/kalendar-natjecanja-hvs-a" aria-label="Vidi više: Hrvatsko veslačko beach sprint prvenstvo">Vidi više</a>
+        </article>
+      </div>
+      <a class="btn_round stretch-btn hm-more" href="https://cdn.prod.website-files.com/6889c97a542ae87c5ae70b5c/6b361456e865f9e6f5f15f6e_Ad.1%20HVS%20kalendar%20natjecanja%20za%202027..pdf">Cijeli kalendar 2027. (PDF)</a>
+    </div>
+    <div>
+      <div class="hm-head"><h2 class="heading-3">Obavijesti tajništva</h2></div>
+      <div>
+        <article class="hm-note"><p class="paragraph-small" style="color: var(--tamnoplava)">28. 12. 2026.</p><h3 class="paragraph" style="font-weight: 700"><a href="https://www.veslanje.hr/obavijesti/sluzbeni-kalendar-domacih-i-medunarodnih-veslackih-natjecanja-za-2027-godinu">Službeni kalendar domaćih i međunarodnih veslačkih natjecanja za 2027. godinu</a></h3></article>
+        <article class="hm-note"><p class="paragraph-small" style="color: var(--tamnoplava)">5. 12. 2026.</p><h3 class="paragraph" style="font-weight: 700"><a href="https://www.veslanje.hr/obavijesti/poziv-za-redovitu-sjednicu-vijeca-klubova-hrvatskog-veslackog-saveza-u-subotu-12-prosinca-2026-godine-drugi-dio">Poziv za redovitu sjednicu Vijeća klubova Hrvatskog veslačkog saveza u subotu 12. prosinca 2026. godine, drugi dio</a></h3></article>
+        <article class="hm-note"><p class="paragraph-small" style="color: var(--tamnoplava)">20. 11. 2026.</p><h3 class="paragraph" style="font-weight: 700"><a href="https://www.veslanje.hr/obavijesti/nesluzbeni-kalendar-domacih-i-medunarodnih-veslackih-natjecanja-za-2027-godinu">Neslužbeni kalendar domaćih i međunarodnih veslačkih natjecanja za 2027. godinu</a></h3></article>
+        <article class="hm-note"><p class="paragraph-small" style="color: var(--tamnoplava)">27. 10. 2026.</p><h3 class="paragraph" style="font-weight: 700"><a href="https://www.veslanje.hr/obavijesti/toni-urlic-prpemni-period-i-selekcija-za-formiranje-posada---power-point-prezentacija-seminar-hvs-pula-24-10-2026">Toni Urlić: Pripremni period i selekcija za formiranje posada, seminar HVS, Pula</a></h3></article>
+      </div>
+      <p class="hm-more paragraph"><a class="tekst-link" href="https://www.veslanje.hr/obavijesti-hvs-a">Sve obavijesti</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · ZA VESLACE I KLUBOVE -->
+<section class="section on-dark" id="veslaci">
+  <div class="container">
+    <h2 class="heading-2" style="color: var(--bijela)">Za veslače i klubove</h2>
+    <div class="hm-quick">
+      <a class="heading-6" href="https://www.veslanje.hr/registracija-veslaca"><span>Registracija veslača</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"></path></svg></a>
+      <a class="heading-6" href="https://hookasp.czd.hr/kasp/zahtjevi/1"><span>Zahtjev za kategorizaciju</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"></path></svg></a>
+      <a class="heading-6" href="#veslaci"><span>Uputa za liječnički pregled</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"></path></svg></a>
+      <a class="heading-6" href="#veslaci"><span>Lijekovi i anti-doping</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"></path></svg></a>
+      <a class="heading-6" href="https://www.veslanje.hr/dokumenti"><span>Dokumenti i pravilnici</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"></path></svg></a>
+      <a class="heading-6" href="https://hvs-rezultati.furkisport.com"><span>Rezultati</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"></path></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" lang="hr" style="background-color: var(--bijela, #ffffff)">
+  <div class="container" style="display: flex; flex-wrap: wrap; gap: var(--size--80px)">
+    <div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--size--16px)">
+      <img src="./assets/4eb31334e649958143ff0673404837a1.png" alt="Logo HVS-a — Hrvatski veslački savez" style="height: 56px; width: auto; align-self: flex-start; display: block">
+      <h2 class="heading-6" style="margin: 0; font-weight: 700">Sjedište:</h2>
+      <ul class="lista paragraph" style="display: flex; flex-direction: column; gap: var(--size--8px)">
+        <li>10000 Zagreb, Trg Krešimira Ćosića 11</li>
+        <li>IBAN: HR5023600001101479381</li>
+        <li>OIB: 11647458067</li>
+      </ul>
+    </div>
+    <div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: var(--size--16px)">
+      <h2 class="heading-6" style="margin: 0; font-weight: 700">Kontakt:</h2>
+      <ul class="lista paragraph" style="display: flex; flex-direction: column; gap: var(--size--8px)">
+        <li><a href="tel:+38513012350">01/3012 350</a></li>
+        <li><a href="mailto:hvs@inet.hr">hvs@inet.hr</a></li>
+        <li><a href="https://maps.google.com/?q=Trg+Kre%C5%A1imira+%C4%86osi%C4%87a+11,+10000+Zagreb">Trg Krešimira Ćosića 11, 10000 Zagreb</a></li>
+      </ul>
+      <ul class="lista paragraph" style="display: flex; flex-wrap: wrap; gap: var(--size--24px)">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="https://web.facebook.com/Hrvatskiveslackisavez">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@HrvatskiVeslačkiSavez">YouTube</a></li>
+      </ul>
+    </div>
+    <div style="flex: 1.5 1 320px; min-width: 0; display: flex; flex-direction: column; gap: var(--size--16px)">
+      <h2 class="heading-6" style="margin: 0; font-weight: 700">Linkovi:</h2>
+      <ul class="lista paragraph" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: var(--size--8px) var(--size--24px)">
+        <li><a href="#">Rezultati</a></li>
+        <li><a href="#">Arhiva</a></li>
+        <li><a href="#">Istaknuta natjecanja</a></li>
+        <li><a href="#">Kalendar natjecanja</a></li>
+        <li><a href="#">Zahtjev za kategorizaciju</a></li>
+        <li><a href="#">Registracija veslača</a></li>
+        <li><a href="#">Uputa za liječnički pregled</a></li>
+        <li><a href="#">Lijekovi i anti-doping</a></li>
+        <li><a href="#">Obavijesti tajništva</a></li>
+        <li><a href="#">Galerija slika - drive</a></li>
+        <li><a href="#">Jarun uživo</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--size--16px); margin-top: var(--size--48px)">
+    <p class="paragraph-small" style="margin: 0">© 2026 HVS. Sva prava pridržana.</p>
+    <ul class="lista paragraph-small" style="display: flex; flex-wrap: wrap; gap: var(--size--24px)">
+      <li><a href="#">Javna nabava</a></li>
+      <li><a href="#">Impresum</a></li>
+      <li><a href="#">Pravo na pristup informacijama</a></li>
+    </ul>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4660}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

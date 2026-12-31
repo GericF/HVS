@@ -1,0 +1,34 @@
+/* HVS komponente — vrijednosti iz tokens.css */
+body { margin: 0; font-family: var(--font-sans); font-size: 16px; line-height: 1.2; color: var(--text--primary); background: var(--bijela); }
+.hvs-row { display: flex; flex-wrap: wrap; gap: var(--size--16px); align-items: center; padding: var(--size--20px); }
+.hvs-stack { display: flex; flex-direction: column; gap: var(--size--24px); padding: var(--size--20px); }
+
+/* Gumbi */
+.navbtn, .btn_round, .btn-primary, .btn-secondary, .submitbtn { display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 16px; text-decoration: none; cursor: pointer; border: 0; transition: all 300ms ease; }
+.navbtn { padding: var(--size--16px) var(--size--28px); border-radius: var(--radius-pill); background: var(--tamnoplava); color: var(--svijetloplava); }
+.navbtn:hover { background: var(--hover-svijetla); color: var(--tamnoplava); }
+.btn_round { padding: var(--size--16px) var(--size--32px); border-radius: var(--radius-pill); background: var(--tamnoplava); color: var(--bijela); }
+.btn-primary { padding: var(--size--16px) var(--size--32px); border-radius: var(--radius-pill); border: 1px solid var(--svijetloplava); background: var(--svijetloplava); color: var(--tamnoplava); }
+.btn-secondary { padding: var(--size--16px) var(--size--32px); border-radius: var(--radius-pill); border: 1px solid var(--svijetloplava); background: transparent; color: var(--svijetloplava); backdrop-filter: blur(5px); }
+.btn-secondary:hover { box-shadow: var(--glow-btn-secondary); transform: translateY(-8px); text-decoration: underline; text-underline-offset: 4px; }
+.submitbtn { padding: var(--size--14px) var(--size--28px); border-radius: var(--radius-submit); background: var(--tamnoplava); color: var(--bijela); }
+.btn:focus-visible, .navbtn:focus-visible, .btn_round:focus-visible, .btn-primary:focus-visible, .btn-secondary:focus-visible, .submitbtn:focus-visible { outline: 2px solid var(--tamnoplava); outline-offset: 3px; }
+.on-dark { background: var(--tamnoplava); }
+.on-dark .btn-secondary:focus-visible, .on-dark .btn-primary:focus-visible { outline-color: var(--svijetloplava); }
+
+/* Kartice */
+.regatta-card { display: flex; align-items: center; justify-content: space-between; gap: var(--size--64px); min-height: 6rem; padding: 0 var(--size--16px); border: 1px solid var(--svijetloplava); border-radius: var(--radius-card); background: var(--kartica-pozadina); }
+.regatta-card.istaknuta { background: var(--kartica-istaknuta); }
+.regatta-card .meta { display: flex; flex-direction: column; gap: 6px; }
+.vijestiitem { width: 306px; overflow: hidden; border: 1px solid var(--svijetloplava); border-radius: var(--radius-vijest); transition: all 300ms ease; }
+.vijestiitem:hover { background: rgba(229, 240, 255, 0.7); transform: scale(1.05); }
+.vijestiitem .img { height: 180px; background: var(--svijetloplava); }
+.vijestiitem .body { padding: var(--size--16px); display: flex; flex-direction: column; gap: var(--size--10px); }
+.heading-vijesti { text-transform: uppercase; font-weight: 700; }
+
+/* Navigacija */
+.navbar { display: flex; align-items: center; justify-content: space-between; padding: var(--size--10px) var(--size--20px); background: var(--bijela); border-bottom: 1px solid var(--svijetloplava); }
+.navlink { color: var(--navlink); text-decoration: none; padding: var(--size--20px); transition: all 300ms ease; display: inline-block; }
+.navlink:hover { color: var(--link-hover); transform: translateY(-3px); text-decoration: underline; text-underline-offset: 4px; }
+.navlink.w--current { color: var(--link-hover); }
+.logo-mjesto { width: 48px; height: 48px; border: 1px dashed var(--tamnoplava); border-radius: 6px; display: grid; place-items: center; font-size: 12px; color: var(--tamnoplava); }

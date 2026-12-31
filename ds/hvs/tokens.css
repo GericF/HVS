@@ -1,0 +1,170 @@
+/* HVS – veslanje.hr — generated from tokens.json */
+:root, [data-theme="light"] {
+  --tamnoplava: #0c2b59; /* Glavna boja brenda. Pozadina primarnih gumba (NavBtn, btn_round, SubmitBTN), naglasci, gornji rub footera. Tekst u bijela/svijetloplava na njoj (kontrast > 12:1). */
+  --svijetloplava: #e5f0ff; /* Sekundarna boja. Rubovi kartica i navbara (1px), pozadina btn-primary, tekst na tamnoplavoj (npr. tekst NavBtn, naslov u heroju preko slike). */
+  --bijela: #ffffff; /* Pozadina stranice, navbara i dropdowna. */
+  --crna: #000000; /* Zadana boja linkova (a). */
+  --text--primary: #000000; /* Sav tekst: naslovi i odlomci na bijela i kartica-pozadina. */
+  --kartica-pozadina: rgba(229, 240, 255, 0.3); /* Pozadina kartica (Regatta Card u Kalendaru natjecanja, kartice rezultata) — svijetloplava na 30%. */
+  --kartica-istaknuta: hsla(215.84, 54.54%, 56%, 0.1); /* Pozadina istaknute kartice regate (combo .regatta-card.istaknuta). */
+  --hover-svijetla: hsla(214.62, 100%, 90%, 1); /* Hover stanje: pozadina NavBtn i filter gumba (radio pill) pri prelasku mišem; tekst tada tamnoplava. */
+  --link-hover: hsla(214.62, 66.67%, 48%, 1); /* Boja stavke izbornika (Navlink) na hover, uz podcrtavanje (offset 4px). */
+  --navlink: #222222; /* Zadana boja stavki izbornika (Webflow w-nav-link). */
+  --glow-btn-secondary: inset 0 0 15px 2px rgba(255, 255, 255, 0.2); /* Hover na btn-secondary (gumb preko fotografije), uz pomak prema gore 8px. */
+}
+:root {
+  --size--8px: 8px; /* Najmanji razmak (ikona–tekst). */
+  --size--10px: 10px; /* Razmak naslov–podnaslov (margin-top-10px). */
+  --size--14px: 14px; /* Vertikalni padding SubmitBTN. */
+  --size--16px: 16px; /* Padding kartice (lijevo/desno), gap u gridovima i grupama gumba. */
+  --size--20px: 20px; /* Bočni padding containera (1.25rem), padding stavki izbornika. */
+  --size--24px: 24px; /* Razmak između kartica (margin-bottom). */
+  --size--28px: 28px; /* Horizontalni padding NavBtn i SubmitBTN. */
+  --size--32px: 32px; /* Horizontalni padding btn_round / btn-primary / btn-secondary; donji padding footera. */
+  --size--36px: 36px; /* Razmak naslova i sadržaja (margin-top-36px). */
+  --size--40px: 40px; /* Veći razmak između blokova. */
+  --size--48px: 48px; /* Razmak između grupa sadržaja. */
+  --size--56px: 56px; /* Razmak između sekcijskih blokova. */
+  --size--64px: 64px; /* Gap između stupaca u Regatta Card. */
+  --size--72px: 72px; /* Veliki razmak sekcija. */
+  --size--80px: 80px; /* Gornji padding footera; gap footer grida. */
+  --size--96px: 96px; /* Veliki razmak sekcija. */
+  --size--112px: 112px; /* Vertikalni padding .section i donji padding heroja. */
+  --size--120px: 120px; /* Najveći razmak (margin-top-120px). */
+  --container-max: 1350px; /* Maksimalna širina .container (centriran, bočni padding 20px). */
+  --hero-top: 160px; /* Gornji padding .herosection (10rem; tablet 136px, mobitel 128px) — ostavlja mjesta fiksnom navbaru. */
+  --radius-pill: 200px; /* Svi gumbi: NavBtn, btn_round, btn-primary, btn-secondary, filter pillovi. */
+  --radius-card: 12px; /* Kartice (Regatta Card, kartice rezultata). */
+  --radius-vijest: 13px; /* Kartica vijesti (.vijestiitem) s fotografijom. */
+  --radius-search: 10px; /* Gumb tražilice (.searchbtn). */
+  --radius-submit: 6px; /* Gumb za slanje obrasca (SubmitBTN). */
+  --font-sans: Lato, sans-serif;
+  --text-heading-1: 700 56px/1.3 var(--font-sans); /* H1 u heroju naslovnice (često .center .white na slici). */
+  --text-heading-1-caps: 700 36px/1.3 var(--font-sans); /* Combo .heading-1.caps — velika slova, za kraće naslove. */
+  --text-heading-2: 700 48px/1.2 var(--font-sans); /* H1 na podstranicama (npr. Kalendar natjecanja) i naslovi sekcija. */
+  --text-heading-3: 700 40px/1.2 var(--font-sans); /* Naslovi unutar sekcija. */
+  --text-heading-4: 700 32px/1.2 var(--font-sans); /* Podnaslovi sekcija. */
+  --text-heading-5: 400 24px/1.2 var(--font-sans); /* Naslovi kartica (naziv regate). Na H3 vijesti: bold i UPPERCASE (.heading-vijesti). */
+  --text-heading-6: 400 20px/1.2 var(--font-sans); /* Meta podaci u karticama (mjesto), naslovi u footeru. Na tabletu weight 600. */
+  --text-body: 400 16px/1.2 var(--font-sans); /* Zadani tekst stranice, navigacija, gumbi. */
+  --text-paragraph: 400 16px/1.3 var(--font-sans); /* Odlomci i tekst u karticama. Combo .bold = 700. */
+  --text-paragraph-small: 400 14px/1.2 var(--font-sans); /* Sitni tekst: datumi, napomene, potpisi. */
+}
+.heading-1 {
+  font-family: var(--font-sans);
+  font-size: 56px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.heading-1-caps {
+  font-family: var(--font-sans);
+  font-size: 36px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.heading-2 {
+  font-family: var(--font-sans);
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.heading-3 {
+  font-family: var(--font-sans);
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.heading-4 {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.heading-5 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.heading-6 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.paragraph {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.paragraph-small {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("fonts/lato-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("fonts/lato-latin-ext-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("fonts/lato-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("fonts/lato-latin-ext-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("fonts/lato-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("fonts/lato-latin-ext-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
